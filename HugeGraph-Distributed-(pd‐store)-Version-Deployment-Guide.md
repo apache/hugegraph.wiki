@@ -6,13 +6,13 @@
 
 # 从源码构建并启动
 
-1. clone 源码 pd-store 分支
+1. clone 源码 master 分支
 
 ```Bash
-git clone -b pd-store https://github.com/apache/hugegraph.git
+git clone https://github.com/apache/hugegraph.git
 ```
 
-2. 在项目根目录下构建
+1. 在项目根目录下构建
 
 ```Bash
 cd hugegraph
@@ -21,61 +21,61 @@ mvn clean install -DskipTests=true
 
 若构建成功，PD, Store, Server 三个模块的构建产物将依次存放在
 
-- PD: `hugegraph-pd/dist/hugegraph-pd-1.5.0.1`
-- Store: `hugegraph-store/dist/hugegraph-store-1.5.0.1`
-- Server: `hugegraph-server/apache-hugegraph-incubating-1.5.0.1`
+- PD: `hugegraph-pd/apache-hugegraph-incubating-pd-1.3.0`
+- Store: `hugegraph-store/apache-hugegraph-incubating-store-1.3.0`
+- Server: `hugegraph-server/apache-hugegraph-incubating-server-1.3.0`
 
 ```Bash
 .
 ├── hugegraph-pd
-│  └── dist
-      ├── hugegraph-pd-1.5.0.1
-      └── hugegraph-pd-1.5.0.1.tar.gz
+│  ├── apache-hugegraph-incubating-pd-1.3.0
+│  └── apache-hugegraph-incubating-pd-1.3.0.tar.gz
 ├── hugegraph-server
-│  ├── apache-hugegraph-incubating-1.5.0.1
-│  └── apache-hugegraph-incubating-1.5.0.1.tar.gz
+│  ├── apache-hugegraph-incubating-server-1.3.0
+│  └── apache-hugegraph-incubating-server-1.3.0.tar.gz
 └─── hugegraph-store
-   └── dist
-      ├── hugegraph-store-1.5.0.1
-      └── hugegraph-store-1.5.0.1.tar.gz
+   ├── apache-hugegraph-incubating-store-1.3.0
+   └── apache-hugegraph-incubating-store-1.3.0.tar.gz
 ```
 
 在运行 pd, store, server 时，上述路径即工作路径
 
-3. 运行 pd
+1. 运行 pd
 
 ```Bash
-cd hugegraph-pd/dist/hugegraph-pd-1.5.0.1
+cd hugegraph-pd/apache-hugegraph-incubating-pd-1.3.0
 ./bin/start-hugegraph-pd.sh
 ```
 
-若启动正常，可以在 `hugegraph-pd/dist/hugegraph-pd-1.5.0.1/logs/hugegraph-pd-stdout.log` 找到下述日志
+若启动正常，可以在 `hugegraph-pd/apache-hugegraph-incubating-pd-1.3.0/logs/hugegraph-pd-stdout.log` 找到下述日志
 
 ```Plain
 2024-04-08 15:15:45 [main] [INFO] o.a.h.p.b.HugePDServer - Started HugePDServer in 3.879 seconds (JVM running for 5.149)
 ```
 
-4. 运行 store
+1. 运行 store
 
 ```Bash
-cd hugegraph-store/dist/hugegraph-store-1.5.0.1
+cd hugegraph-store/apache-hugegraph-incubating-store-1.3.0
 ./bin/start-hugegraph-store.sh
 ```
 
-若启动正常，可以在 `hugegraph-store/dist/hugegraph-store-1.5.0.1/logs/hugegraph-store-server.log` 找到下述日志
+若启动正常，可以在 `hugegraph-store/apache-hugegraph-incubating-store-1.3.0/logs/hugegraph-store-server.log` 找到下述日志
 
 ```Plain
 2024-04-08 15:16:29 [main] [INFO] o.a.h.s.n.StoreNodeApplication - Started StoreNodeApplication in 4.794 seconds (JVM running for 6.21)
 ```
 
-5. 运行 server
+1. 运行 server
 
 ```Bash
-cd hugegraph-server/apache-hugegraph-incubating-1.5.0.1
+cd hugegraph-server/apache-hugegraph-incubating-server-1.3.0
 ./bin/start-hugegraph.sh -p true
 ```
 
-传入 `-p true` 导入示例图，参考 https://hugegraph.apache.org/docs/quickstart/hugegraph-server/#517-create-an-example-graph-when-startup
+传入 `-p true` 导入示例图，参考
+
+https://hugegraph.apache.org/docs/quickstart/hugegraph-server/#517-create-an-example-graph-when-startup
 
 简单的验证
 
@@ -84,7 +84,7 @@ cd hugegraph-server/apache-hugegraph-incubating-1.5.0.1
 {"graphs":["hugegraph"]}
 ```
 
-6. 停止 server, store, pd
+1. 停止 server, store, pd
 
 **按顺序**在上述**各目录下**执行
 
@@ -98,9 +98,9 @@ cd hugegraph-server/apache-hugegraph-incubating-1.5.0.1
 
 在这个[页面](https://github.com/hugegraph/hugegraph/releases/tag/pd-store-tmp)下载 pd, store, server tar 包并解压，解压之后将得到下述文件夹
 
-- `hugegraph-pd-1.5.0.1`
-- `hugegraph-store-1.5.0.1`
-- `apache-hugegraph-incubating-1.5.0.1`
+- `apache-hugegraph-incubating-pd-1.3.0`
+- `apache-hugegraph-incubating-store-1.3.0`
+- `apache-hugegraph-incubating-server-1.3.0`
 
 之后流程与上述一致
 
@@ -182,7 +182,7 @@ port: 8183
 
 仅以 PD 节点 A 为例
 
-修改配置文件 `hugegraph-pd-1.5.0.1/conf/application.yml`
+修改配置文件 `hugegraph-pd/apache-hugegraph-incubating-pd-1.3.0/conf/application.yml`
 
 ```YAML
 spring:
@@ -254,7 +254,7 @@ partition:
 
 仅以 Store 节点 A 为例
 
-修改配置文件 `hugegraph-store/dist/hugegraph-store-1.5.0.1/conf/application.yml`
+修改配置文件 `hugegraph-store/apache-hugegraph-incubating-store-1.3.0/conf/application.yml`
 
 ```YAML
 pdserver:
