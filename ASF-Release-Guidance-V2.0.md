@@ -266,9 +266,28 @@ Q2: 推送时提示 `401/400` 错误 (deploy)
 
 A: 首先如果是出现 `401: Unauthorized`  多半是你 `settings.xml` 的配置都没有设置, 要么没有生效读旧配置去了, 或者是账户名错了, 执行`mvn help:effective-settings` 获得当前配置, 然后**认真检查一下**; 然后如果出现 `400: Bad Request` 至少说明配置已经有了, 但是没有正确提交成功, 或者是你提交的仓库没有在 JIRA 上申请过 Nexus 权限, 请参考上一节的工单确认
 
+Q3: 升级 revision 后构建时报错
+
+A: 在 `settings.xml` 中配置 repository 优先读取本地的 maven 仓库
+
+```xml
+<repository>
+  <id>local-first</id>
+  <url>file://${user.home}/.m2/repository</url>
+  <releases>
+    <enabled>true</enabled>
+  </releases>
+  <snapshots>
+    <enabled>true</enabled>
+  </snapshots>
+</repository>
+```
+
 #### 4.1 处理 Staging 状态
 
 如果上面的 `deploy` 成功了, 其实你本地的一系列 jar 包就已经上传到了 apache 的 maven 仓库, 但它只是一个 `staging` (暂存)状态, 我们用 ApacheID 登录 [staging repository](https://repository.apache.org/#stagingRepositories) 页面, 可以在这看到刚上传的仓库 然后这里之后我们要点击 `close` 让它确认**发布**才能被之后公网访问 (见4.2)
+
+> close 时候的 description 是一个备注信息，能区分多个模块/版本就行
 
 ![image](https://github.com/apache/incubator-hugegraph/assets/79143929/9fa147ce-f5e0-4bd1-9693-459134ec93c7)
 
