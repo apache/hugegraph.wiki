@@ -12,7 +12,7 @@
 git clone https://github.com/apache/hugegraph.git
 ```
 
-1. 在项目根目录下构建
+2. 在项目根目录下构建
 
 ```Bash
 cd hugegraph
@@ -40,7 +40,7 @@ mvn clean install -DskipTests=true
 
 在运行 pd, store, server 时，上述路径即工作路径
 
-1. 运行 pd
+3. 运行 pd
 
 ```Bash
 cd hugegraph-pd/apache-hugegraph-incubating-pd-1.3.0
@@ -53,7 +53,7 @@ cd hugegraph-pd/apache-hugegraph-incubating-pd-1.3.0
 2024-04-08 15:15:45 [main] [INFO] o.a.h.p.b.HugePDServer - Started HugePDServer in 3.879 seconds (JVM running for 5.149)
 ```
 
-1. 运行 store
+4. 运行 store
 
 ```Bash
 cd hugegraph-store/apache-hugegraph-incubating-store-1.3.0
@@ -66,7 +66,7 @@ cd hugegraph-store/apache-hugegraph-incubating-store-1.3.0
 2024-04-08 15:16:29 [main] [INFO] o.a.h.s.n.StoreNodeApplication - Started StoreNodeApplication in 4.794 seconds (JVM running for 6.21)
 ```
 
-1. 运行 server
+5. 运行 server
 
 ```Bash
 cd hugegraph-server/apache-hugegraph-incubating-server-1.3.0
@@ -84,7 +84,7 @@ https://hugegraph.apache.org/docs/quickstart/hugegraph-server/#517-create-an-exa
 {"graphs":["hugegraph"]}
 ```
 
-1. 停止 server, store, pd
+6. 停止 server, store, pd
 
 **按顺序**在上述**各目录下**执行
 
