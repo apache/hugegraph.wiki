@@ -15,7 +15,7 @@
 ## 0x01: General Configuration
 
 - First confirm that the preparatory work/configuration files, etc. are completed, and then start to modify and adjust. At this time, you can get multiple benefits, adjust multiple parts at the same time, and the efficiency is much higher
-  - First import the IDEA-specific [hugegraph-style.xml](https://github.com/apache/incubator-hugegraph/blob/master/hugegraph-style.xml) code style configuration (**must**)
+  - First import the IDEA-specific [.editorconfig/hugegraph-style](https://github.com/apache/incubator-hugegraph/blob/master/.editorconfig) code style configuration (**must**)
   - Install [autocorrect](https://plugins.jetbrains.com/plugin/20244-autocorrect) + [grammar check](https://github.com/apache/incubator-hugegraph-doc/pull/282#issuecomment-1719156940)(grazie) plugins in the IDEA store, and turn on the use in the [options](https://github.com/apache/incubator-hugegraph-doc/pull/282#issuecomment-1719156940), automatically process typesetting comments/Chinese and English/spaces/punctuation, etc.)
   - Check the "Auto Import" option to ensure that "Add on the fly" + "Optimize on the fly" is turned on✓
   - Create a "Copyright Profile" in the IDEA settings, copy the community license header comment text configuration (also select it in "profile" as your **default copyright** settings)
@@ -87,7 +87,7 @@ Appendix: (ASF standard header, new files should adopt this typesetting, some ol
 ## 第一步: 通用配置
 
 - 先确认准备工作/配置文件等做完, 然后再开始修改调整, 此时可以一举多得, 同时调整多个部分, 效率高许多
-  - 首先导入 IDEA 专属  [hugegraph-style.xml](https://github.com/apache/incubator-hugegraph/blob/master/hugegraph-style.xml) code style 配置 (**务必**)
+  - 首先导入 IDEA 专属  [.editorconfig/hugegraph-style](https://github.com/apache/incubator-hugegraph/blob/master/.editorconfig) code style 配置 (**务必**)
   - IDEA 商店安装 [autocorrect](https://plugins.jetbrains.com/plugin/20244-autocorrect) + [语法检查](https://github.com/apache/incubator-hugegraph-doc/pull/282#issuecomment-1719156940)(grazie) 插件, 并在[选项中](https://github.com/apache/incubator-hugegraph-doc/pull/282#issuecomment-1719156940)开启使用, 自动处理排版注释/中英文/空格/标点符号等)
   - 检查"Auto Import" 选项, 确保 "Add on the fly" + "Optimize on the fly" 开启✓
   - IDEA 设置中新建 "Copyright Profile", 复制社区 license header 注释文本配置后, 先单文件/小范围测试再铺开到模块级别
