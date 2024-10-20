@@ -81,9 +81,9 @@ Appendix: (ASF standard header, new files should adopt this typesetting, some ol
    - 社区基于它简化去掉了 `style/ci/build/perf/test` 这些扩展 tag
    - 只保留/使用**最核心**的 `feat/fix/chore/docs/refactor/BREAKING CHANGE` (除专属名词外均采用**小写字母**)
 > PS: Refined Github 支持对 [conventional-commits](https://github.com/refined-github/refined-github/wiki/Customization#conventional-commits) 进行标识，但是仅[支持](https://github.com/refined-github/refined-github/blob/main/source/helpers/conventional-commits.ts) Google-Conventional-Commit 中约定的格式，建议与下述格式保持完全一致，否则就无法识别到
-> - ✅ fix(server): NPE when query Gremlin
-> - ❌ fix(server):NPE when query Gremlin (少了一个空格)
-> - ❌ fixs(server): NPE when query Gremlin (tag 不一致)
+> - ✅ fix(server): handle NPE when query Gremlin
+> - ❌ fix(server):handle NPE when query Gremlin (少了一个空格)
+> - ❌ fixs(server): handle NPE when query Gremlin (tag 不一致)
 5. 可阅读学习 [GitHub 使用的一些小技巧](https://xuanwo.io/reports/2022-32/) 文章
 
 
