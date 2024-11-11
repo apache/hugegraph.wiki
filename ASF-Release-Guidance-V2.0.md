@@ -104,6 +104,8 @@ svn ci -m "add gpg public key for xxx" # xxx 对应你的 ApacheId
 # curl https://dist.apache.org/repos/dist/release/incubator/hugegraph/KEYS 
 ```
 
+<details>
+<summary> Legacy Issue </summary>
 #### 3. 提交 JIRA 工单配置 Maven/SVN 权限
 
 *这个已经完成, 无需再管, 其他同学可以跳过*
@@ -111,6 +113,7 @@ svn ci -m "add gpg public key for xxx" # xxx 对应你的 ApacheId
 这个按照官方文档指示, 我们也需要提交一个工单申请 maven(nexus) 的权限, 这样之后项目需要被用户公开访问的 jar 包才能正常获取, 另外就是 SVN 仓库默认似乎也是不存在的, 也需要申请一下地址(建议一起申请下)
 
 Project 选择 `Incubator`, 然后描述里主要就填写前三个参数,  SVN 地址可以直接换成 Github 地址, 第四个 `TLP project` 没太理解, 看了下似乎暂不用管 (搜索了关键词看了下其他项目提交的工单, 基本如此) [我们的 maven 工单见[INFRA-23771](https://issues.apache.org/jira/browse/INFRA-23771), SVN 工单见 [INFRA-23796](https://issues.apache.org/jira/browse/INFRA-23796)]
+</details>
 
 ## 0x02. 配置 Maven 
 
