@@ -124,7 +124,8 @@ Appendix: (ASF standard header, new files should adopt this typesetting, some ol
 
 ---
 
-附录: (ASF 标准头, 新的文件都应该采用这个排版, 有些旧排版的换行对齐不太合理, 应该予以统一替换
+附录: (ASF 标准头 (Java版), 新的文件都应该采用这个排版, 有些旧排版的换行对齐不太合理, 应该予以统一替换
+
 ```java
 /*
  * Licensed to the Apache Software Foundation (ASF) under one or more
@@ -143,3 +144,5 @@ Appendix: (ASF standard header, new files should adopt this typesetting, some ol
  * limitations under the License.
  */
 ```
+
+**PS:** 其他格式 (python/go/shell/xml) 等类似的替换即可 (IDE 一般都可以配置一个 template, 支持多种语言自动识别)
