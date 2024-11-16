@@ -21,21 +21,21 @@ mvn clean install -DskipTests=true
 
 若构建成功，PD, Store, Server 三个模块的构建产物将依次存放在
 
-- PD: `hugegraph-pd/apache-hugegraph-incubating-pd-1.5.0`
-- Store: `hugegraph-store/apache-hugegraph-incubating-store-1.5.0`
-- Server: `hugegraph-server/apache-hugegraph-incubating-server-1.5.0`
+- PD: `hugegraph-pd/apache-hugegraph-pd-incubating-1.5.0`
+- Store: `hugegraph-store/apache-hugegraph-store-incubating-1.5.0`
+- Server: `hugegraph-server/apache-hugegraph-server-incubating-1.5.0`
 
 ```Bash
 .
 ├── hugegraph-pd
-│  ├── apache-hugegraph-incubating-pd-1.5.0
-│  └── apache-hugegraph-incubating-pd-1.5.0.tar.gz
+│  ├── apache-hugegraph-pd-incubating-1.5.0
+│  └── apache-hugegraph-pd-incubating-1.5.0.tar.gz
 ├── hugegraph-server
-│  ├── apache-hugegraph-incubating-server-1.5.0
-│  └── apache-hugegraph-incubating-server-1.5.0.tar.gz
+│  ├── apache-hugegraph-server-incubating-1.5.0
+│  └── apache-hugegraph-server-incubating-1.5.0.tar.gz
 └─── hugegraph-store
-   ├── apache-hugegraph-incubating-store-1.5.0
-   └── apache-hugegraph-incubating-store-1.5.0.tar.gz
+   ├── apache-hugegraph-store-incubating-1.5.0
+   └── apache-hugegraph-store-incubating-1.5.0.tar.gz
 ```
 
 在运行 pd, store, server 时，上述路径即工作路径
@@ -43,11 +43,11 @@ mvn clean install -DskipTests=true
 3. 运行 pd
 
 ```Bash
-cd hugegraph-pd/apache-hugegraph-incubating-pd-1.5.0
+cd hugegraph-pd/apache-hugegraph-pd-incubating-1.5.0
 ./bin/start-hugegraph-pd.sh
 ```
 
-若启动正常，可以在 `hugegraph-pd/apache-hugegraph-incubating-pd-1.5.0/logs/hugegraph-pd-stdout.log` 找到下述日志
+若启动正常，可以在 `hugegraph-pd/apache-hugegraph-pd-incubating-1.5.0/logs/hugegraph-pd-stdout.log` 找到下述日志
 
 ```Plain
 2024-04-08 15:15:45 [main] [INFO] o.a.h.p.b.HugePDServer - Started HugePDServer in 3.879 seconds (JVM running for 5.149)
@@ -56,11 +56,11 @@ cd hugegraph-pd/apache-hugegraph-incubating-pd-1.5.0
 4. 运行 store
 
 ```Bash
-cd hugegraph-store/apache-hugegraph-incubating-store-1.5.0
+cd hugegraph-store/apache-hugegraph-store-incubating-1.5.0
 ./bin/start-hugegraph-store.sh
 ```
 
-若启动正常，可以在 `hugegraph-store/apache-hugegraph-incubating-store-1.5.0/logs/hugegraph-store-server.log` 找到下述日志
+若启动正常，可以在 `hugegraph-store/apache-hugegraph-store-incubating-1.5.0/logs/hugegraph-store-server.log` 找到下述日志
 
 ```Plain
 2024-04-08 15:16:29 [main] [INFO] o.a.h.s.n.StoreNodeApplication - Started StoreNodeApplication in 4.794 seconds (JVM running for 6.21)
@@ -69,7 +69,7 @@ cd hugegraph-store/apache-hugegraph-incubating-store-1.5.0
 5. 运行 server
 
 ```Bash
-cd hugegraph-server/apache-hugegraph-incubating-server-1.5.0
+cd hugegraph-server/apache-hugegraph-server-incubating-1.5.0
 ./bin/start-hugegraph.sh -p true
 ```
 
@@ -98,9 +98,9 @@ https://hugegraph.apache.org/docs/quickstart/hugegraph-server/#517-create-an-exa
 
 在这个[页面](https://github.com/hugegraph/hugegraph/releases/tag/pd-store-tmp)下载 pd, store, server tar 包并解压，解压之后将得到下述文件夹
 
-- `apache-hugegraph-incubating-pd-1.5.0`
-- `apache-hugegraph-incubating-store-1.5.0`
-- `apache-hugegraph-incubating-server-1.5.0`
+- `apache-hugegraph-pd-incubating-1.5.0`
+- `apache-hugegraph-store-incubating-1.5.0`
+- `apache-hugegraph-server-incubating-1.5.0`
 
 之后流程与上述一致
 
@@ -182,7 +182,7 @@ port: 8183
 
 仅以 PD 节点 A 为例
 
-修改配置文件 `hugegraph-pd/apache-hugegraph-incubating-pd-1.5.0/conf/application.yml`
+修改配置文件 `hugegraph-pd/apache-hugegraph-pd-incubating-1.5.0/conf/application.yml`
 
 ```YAML
 spring:
@@ -254,7 +254,7 @@ partition:
 
 仅以 Store 节点 A 为例
 
-修改配置文件 `hugegraph-store/apache-hugegraph-incubating-store-1.5.0/conf/application.yml`
+修改配置文件 `hugegraph-store/apache-hugegraph-store-incubating-1.5.0/conf/application.yml`
 
 ```YAML
 pdserver:
