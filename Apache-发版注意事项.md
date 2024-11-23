@@ -121,7 +121,7 @@ ASF 规定了[部分](https://www.apache.org/legal/src-headers.html#faq-exceptio
 **孵化中**的项目的任何发行包(包括网站)都需要携带 `DISCLAIMER` (免责声明)文件, 这个听起来挺**法务化**的文件有两个选择: (详见官方[说明](https://incubator.apache.org/policy/incubation.html#disclaimers))
 
 1. **标准版:** 可以遵循 ASF 的所有发布政策的孵化项目, 命名为 `DISCLAIMER` 文件 (条件允许应优先考虑)
-2. **WIP ** (Work In Progress) 版本: 意味着发版过程中会**有部分**不能满足 ASF 要求的发布政策, 命名为 `DISCLAIMER-WIP`, 这里"**不满足**"的条件较为宽松, 例如 `*GPL/CC-BY` 等 X 类不兼容的许可都可以容忍 (若更特殊的情况最好是咨询导师/邮件)
+2. **WIP** (Work In Progress) 版本: 意味着发版过程中会**有部分**不能满足 ASF 要求的发布政策, 命名为 `DISCLAIMER-WIP`, 这里"**不满足**"的条件较为宽松, 例如 `*GPL/CC-BY` 等 X 类不兼容的许可都可以容忍 (若更特殊的情况最好是咨询导师/邮件)
 
 两种说明的模板内容是不一样的, 尤其是 `WIP` 版本需要具体列出"**已知问题列表**", 也就是提醒使用方这些地方可能需要留意检查, 另外要注意的是, 孵化项目在毕业前需要转为标准的 `DISCLAIMER` 声明 (也就意味着 `WIP` 版提到相关发布问题都被解决了)
 
@@ -142,7 +142,7 @@ ASF 的项目要求 `Copyright` 需放在 `NOTICE` 文件中而不能是 `licens
 1. 将这种 ASF 不允许携带的引用变为**可选项**, 例如 oracle 的 `ojdbc.jar` 包, 可以写文档告诉需要的用户去自行下载然后关联/启用上
 2. 若一个项目协议允许 **多种许可**, 只要包含和 `ASL2.0` 兼容的许可即可使用，并且在项目 `LICENSE` 文件中指定我们选择的许可
 3. 另外要注意 `CC-BY (Creative Commons)` 许可, 若单独出现 ASF 也是[不允许](https://www.apache.org/legal/resolved.html#cc-by)的 (这个可能大家容易忽视, 建议使用插件扫描)
-  - [CC0](https://www.apache.org/legal/resolved.html#handling-public-domain-licensed-works) (Creative Commons [CC0](http://creativecommons.org/about/cc0)) 是可以被直接引入的, 视为类 public domain 的 A 类宽松许可
+   - [CC0](https://www.apache.org/legal/resolved.html#handling-public-domain-licensed-works) (Creative Commons [CC0](http://creativecommons.org/about/cc0)) 是可以被直接引入的, 视为类 public domain 的 A 类宽松许可
 
 ## 7. Binary/Archive
 
