@@ -158,7 +158,7 @@ ASF 的项目要求 `Copyright` 需放在 `NOTICE` 文件中而不能是 `licens
 这里主要是一些容易误解的**杂项**细节点, 但是出错也可能会导致发版重回:
 1. 发版分支可以进行单独更新, 但是一旦发版 `VOTE` 邮件发出, 则必须**固化**下来/停止后续任何更新提交 (否则会被视为不合规)
 2. 发版的时候, 因为很可能有**多轮**, 所以建议 tag 使用 rc 后缀, 例如 `1.0.0-rc1` 代表第一次投票, 打回则递增 rc 数字 (非强制但建议)
-3. 分支 (branch) 按 ASF [邮件](https://lists.apache.org/thread/k08vq5r4nfos2ptn69w2fbm2mvmkb91n)中提到并不需要, 所以保留 `release-1.0.0` 复用即可 
+3. 分支 (branch) 按 ASF [邮件](https://lists.apache.org/thread/k08vq5r4nfos2ptn69w2fbm2mvmkb91n)中提到并不必要, 所以保留 `release-1.0.0` 复用即可 
 4. 可以在发版邮件里携带 tag 最近一次的  `Commit-ID` (缩略位即可), 方便确认
 5. 发版**未完成**之前, 官网的下载页面**不可**携带临时下载地址 (同理 Github 的 Release 页面务必使用 `pre-release` 而不可使用 `latest release`
 6. 官网下载页面或项目的 `README` 中最好有基本的 "完整性校验" + "如何编译源码" 的**文档**说明 (非必要但建议)
