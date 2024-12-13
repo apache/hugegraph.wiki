@@ -143,6 +143,7 @@ ASF 的项目要求 `Copyright` 需放在 `NOTICE` 文件中而不能是 `licens
 2. 若一个项目协议允许 **多种许可**, 只要包含和 `ASL2.0` 兼容的许可即可使用，并且在项目 `LICENSE` 文件中指定我们选择的许可
 3. 另外要注意 `CC-BY (Creative Commons)` 许可, 若单独出现 ASF 也是[不允许](https://www.apache.org/legal/resolved.html#cc-by)的 (这个可能大家容易忽视, 建议使用插件扫描)
    - [CC0](https://www.apache.org/legal/resolved.html#handling-public-domain-licensed-works) (Creative Commons [CC0](http://creativecommons.org/about/cc0)) 是可以被直接引入的, 视为类 public domain 的 A 类宽松许可
+   - 补充[如何处理 public domain](https://www.apache.org/legal/resolved.html#handling-public-domain-licensed-works)，同时有 public domain 和 cc0 的，优先 public domain
 
 ## 7. Binary/Archive
 
