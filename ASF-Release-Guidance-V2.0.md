@@ -510,9 +510,7 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 
 4. (可选) 修改 GitHub 的 `README`，将版本号更新到最新发布的版本, 以及增加说明/修复联系方式等
 
-5. (**重要**) 在官网下载[中英文页面](https://hugegraph.apache.org/docs/download/download/)上提交 PR 加入最新版本的**二进制/源码包**下载链接 (注意确认**有效**避免 404)
-
-5.1. 在 doc repo 中添加对应的 release note，可以考虑先生成 draft 后续优化，prompt 可参考
+5. (**重要**) 在官网下载[中英文页面](https://hugegraph.apache.org/docs/download/download/)上提交 PR 加入最新版本的**二进制/源码包**下载链接 (注意确认**有效**避免 404)；以及在 doc repo 中添加对应的 release note，可以考虑先生成 draft 后续优化，prompt 可参考
 
 ```text
 # 角色 
