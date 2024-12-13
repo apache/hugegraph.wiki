@@ -525,9 +525,7 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 3. 输出 markdown 格式的文本
 4. 如果有不确定分类的 PR, 可以把它们留在最后一起提供给我来判断
 # 输入
-```
 copy release note from github
-```
 ```
 
 6. (可选) 有必要可合并/删除相应 release 分支, 无必要则跳过此步 (注意 `tag` 不可删)
