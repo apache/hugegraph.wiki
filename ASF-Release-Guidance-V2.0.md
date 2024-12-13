@@ -209,7 +209,7 @@ git checkout -b release-1.x.x # tag 可以在 GitHub 上打
 
 发布后确认是 `pre-release` 状态, 进入下一步修改版本等操作. (注意 GitHub 可能会发送邮件广播, 慎重操作)
 
-> 也可以考虑使用 draft 状态
+> 也可以考虑使用 draft 状态; release 中无需添加额外的 assets
 
 #### 2.3 通用 pom 修改
 
