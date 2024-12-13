@@ -100,7 +100,7 @@ Note:
 - ASF 推荐发版可使用 apache 邮箱方便身份确认, 请提前在 Gmail 或其他邮箱里配置 apache 邮箱发件设置并**测试**
 - 参与投票验证的同学, 验证内容 + 回复邮件模板参考[此处](https://hugegraph.apache.org/cn/docs/contribution-guidelines/validate-release/#%E9%82%AE%E4%BB%B6%E6%A8%A1%E6%9D%BF)
 - 对于邮件中的 `Git tag & commit hash for the release`，tag 最好设置为 1.x.x-rcy，这里的 y 代表第几轮投票，最后在 GitHub Releases 中选取的 tag 即为 1.x.x 无需带上 rc
-  - 不用贴 branch 地址, branch 非必须, tag 必须，记得提前创建好 tag
+  - 不用贴 branch 地址, branch 非必须, tag 必须; 记得提前创建好 tag
 
 #### B. 关闭投票邮件
 
