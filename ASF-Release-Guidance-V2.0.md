@@ -524,7 +524,9 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 
 在发版流程走完, 确认 maven/download 等都可以正常下载使用后, 发一封通知邮件告诉大家**发版正式完成** (不用投票)
 
-发邮件到 `general@incubator.apache.org` 抄送 `dev@hugegraph.apache.org` 宣布正式 release (邮件模版 如下：)
+发邮件到 `general@incubator.apache.org` 抄送 `dev@hugegraph.apache.org` 宣布正式 release (邮件模版如下)
+
+> 1.5.0 announce 🔗: https://lists.apache.org/thread/ndrg2ok1j3mz1vlc37zlxz3ypg55opbj
 
 ```
 Hi all,
