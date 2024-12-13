@@ -209,6 +209,7 @@ git checkout -b release-1.x.x # tag 可以在 GitHub 上打
 
 发布后确认是 `pre-release` 状态, 进入下一步修改版本等操作. (注意 GitHub 可能会发送邮件广播, 慎重操作)
 
+> 也可以考虑使用 draft 状态
 
 #### 2.3 通用 pom 修改
 
@@ -294,7 +295,7 @@ A: 在 `settings.xml` 中配置 repository 优先读取本地的 maven 仓库
 
 ![image](https://github.com/apache/incubator-hugegraph/assets/79143929/9fa147ce-f5e0-4bd1-9693-459134ec93c7)
 
-另外需要注意, 如果你发布多个`staging`版本, 确认新版发布无误后需要`drop`掉之前的发版才会让新版生效, 否则不会默认覆盖
+另外需要注意, 如果你发布多个`staging`版本, 确认新版发布无误后需要 `drop` 掉之前的发版才会让新版生效, 否则不会默认覆盖
 
 很容易误解的是为啥会是关闭的选项, 而不是"确认"之类的, 这里需要单独解释下 Nexus 上[发布](https://help.sonatype.com/repomanager2/staging-releases/managing-staging-repositories)的核心流程图 (包括后面的Promote/Release/Drop含义)
 
@@ -510,7 +511,7 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 
 4. (可选) 修改 GitHub 的 `README`，将版本号更新到最新发布的版本, 以及增加说明/修复联系方式等
 
-5. (**重要**) 在官网下载[中英文页面](https://hugegraph.apache.org/docs/download/download/)上提交 PR 加入最新版本的**二进制/源码包**下载链接 (注意确认**有效**避免 404)；以及在 doc repo 中添加对应的 release note，可以考虑先生成 draft 后续优化，prompt 可参考
+5. (**重要**) 在官网下载[中英文页面](https://hugegraph.apache.org/docs/download/download/)上提交 PR 加入最新版本的**二进制/源码包**下载链接 (注意确认**有效**避免 404)；以及在 doc repo 中添加对应的 release note，可以考虑先生成 draft 后续再优化，prompt 可参考
 
     ```text
     # 角色 
@@ -532,7 +533,7 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 
 ![image](https://github.com/user-attachments/assets/b0c278bc-3460-4b44-b0b3-ba351d27c437)
 
-> Automatically Drop 这个 option 默认开启，可保持不变 (虽然有点迷惑，感觉这里应该说的是 staged repo)
+> Automatically Drop 这个 option 默认开启，可保持不变 (虽然有点迷惑，感觉这里应该说的是 staged repo)；同上 description 是一个备注信息，能区分多个模块/版本就行
 
 8. 在 [actions](https://github.com/hugegraph/actions/actions) 仓库发布 tag 对应的稳定版本容器镜像到 [DockerHub](https://hub.docker.com/r/hugegraph/hugegraph/tags) 上
 
