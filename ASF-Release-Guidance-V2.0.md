@@ -514,6 +514,10 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 
 7. 最后才能把 maven 仓库里处于 `staging` 状态的包点击 `release` 转换为正式发布 (需要等待 **24h** 同步, 此后任何人都可以直接下载访问)
 
+![image](https://github.com/user-attachments/assets/b0c278bc-3460-4b44-b0b3-ba351d27c437)
+
+> Automatically Drop 这个 option 默认开启，可保持不变 (虽然有点迷惑，感觉这里应该说的是 staged repo)
+
 8. 在 [actions](https://github.com/hugegraph/actions/actions) 仓库发布 tag 对应的稳定版本容器镜像到 [DockerHub](https://hub.docker.com/r/hugegraph/hugegraph/tags) 上
 
 #### B. 邮件告知 + 更新发版信息
@@ -568,7 +572,7 @@ On behalf of Apache HugeGraph(incubating) Team
 
 
 
-下载原有 `clutch status` 信息, 并进行更新, 生效后可在[clutch](https://incubator.apache.org/clutch/hugegraph.html)和[projects](https://incubator.apache.org/projects/hugegraph.html)页面查询 (**注:** 新的 PMC/Committer 等也需要及时更新到页面上)
+下载原有 `clutch status` 信息, 并进行更新, 生效后可在 [clutch](https://incubator.apache.org/clutch/hugegraph.html) 和 [projects](https://incubator.apache.org/projects/hugegraph.html) 页面查询 (**注:** 新的 PMC/Committer 等也需要及时更新到页面上)
 
 ```bash
 # 1. 下载记录状态变更の文件
