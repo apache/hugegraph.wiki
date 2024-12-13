@@ -28,6 +28,10 @@
 
 下面的模板仅供参考, 请注意使用纯文本模式发送邮件避免乱码: (特别注意修改**版本号**)
 
+> 1.5.0 投票连接: https://lists.apache.org/thread/jfcr2vlrwn7bzmg32d8ljqpmc6794vj0
+
+> 可考虑提前 cc 各位 Mentor 的 Mail 📮
+
 ```html
 邮件标题：
 [VOTE] Release Apache HugeGraph (Incubating) 1.x.x
@@ -95,6 +99,7 @@ Note:
 - 发送邮件后, 请从[hugegraph-dev 邮箱](https://lists.apache.org/list?dev@hugegraph.apache.org)里复制邮件链接发到 committer/发版群
 - ASF 推荐发版可使用 apache 邮箱方便身份确认, 请提前在 Gmail 或其他邮箱里配置 apache 邮箱发件设置并**测试**
 - 参与投票验证的同学, 验证内容 + 回复邮件模板参考[此处](https://hugegraph.apache.org/cn/docs/contribution-guidelines/validate-release/#%E9%82%AE%E4%BB%B6%E6%A8%A1%E6%9D%BF)
+- 对于邮件中的 `Git tag & commit hash for the release`，tag 最好设置为 1.x.x-rcy，这里的 y 代表第几轮投票，最后在 GitHub Releases 中选取的 tag 即为 1.x.x 无需带上 rc
 
 #### B. 关闭投票邮件
 
@@ -176,6 +181,10 @@ Note:
 #### A. Incubator 社区投票模板 (general)
 
 参考示例: (之后可以把上一次的**投票链接**放此处参考, 记得修改**版本号**)
+
+> 1.5.0 投票连接: https://lists.apache.org/thread/96f7xptw7q82ykozv95xoc56vfc6z7lc
+
+> 考虑提前 cc 各位 Mentor 的 Mail 📮 及 (Possibly) Friendly Mail 📮
 
 ```html
 邮件标题：[VOTE] Release Apache HugeGraph(Incubating) 1.0.0
