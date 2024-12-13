@@ -512,19 +512,19 @@ PS: 篇幅原因, 邮件模板参考 [WIKI](https://github.com/apache/incubator-
 
 5. (**重要**) 在官网下载[中英文页面](https://hugegraph.apache.org/docs/download/download/)上提交 PR 加入最新版本的**二进制/源码包**下载链接 (注意确认**有效**避免 404)；以及在 doc repo 中添加对应的 release note，可以考虑先生成 draft 后续优化，prompt 可参考
 
-```text
-# 角色 
-假设你是一个熟悉 Apache HugeGraph 图数据库的专业 Release Note 发版人员
-# 任务
-现在需要给 HugeGraph 的 1.5.0 新版本编写 Release Note, 已有 1.0 ~ 1.5 版本之间的所有 PR 信息, 但是缺乏分类和整理
-# 要求
-1. 帮我按 "API Changes/Feature Changes/Bug Fix/Option Changes/Other Changes" 进行分类
-2. 注意不要创造任何不存在的 PR 内容或者链接, 仅需根据已有信息进行分类即可
-3. 输出 markdown 格式的文本
-4. 如果有不确定分类的 PR, 可以把它们留在最后一起提供给我来判断
-# 输入
-copy release note from github
-```
+    ```text
+    # 角色 
+    假设你是一个熟悉 Apache HugeGraph 图数据库的专业 Release Note 发版人员
+    # 任务
+    现在需要给 HugeGraph 的 1.5.0 新版本编写 Release Note, 已有 1.0 ~ 1.5 版本之间的所有 PR 信息, 但是缺乏分类和整理
+    # 要求
+    1. 帮我按 "API Changes/Feature Changes/Bug Fix/Option Changes/Other Changes" 进行分类
+    2. 注意不要创造任何不存在的 PR 内容或者链接, 仅需根据已有信息进行分类即可
+    3. 输出 markdown 格式的文本
+    4. 如果有不确定分类的 PR, 可以把它们留在最后一起提供给我来判断
+    # 输入
+    copy release note from github
+    ```
 
 6. (可选) 有必要可合并/删除相应 release 分支, 无必要则跳过此步 (注意 `tag` 不可删)
 
