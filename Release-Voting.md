@@ -28,7 +28,7 @@
 
 下面的模板仅供参考, 请注意使用纯文本模式发送邮件避免乱码: (特别注意修改**版本号**)
 
-> 1.5.0 投票连接: https://lists.apache.org/thread/jfcr2vlrwn7bzmg32d8ljqpmc6794vj0
+> 1.5.0 vote 🔗: https://lists.apache.org/thread/jfcr2vlrwn7bzmg32d8ljqpmc6794vj0
 
 > 可考虑提前 cc 各位 Mentor 的 Mail 📮
 
@@ -182,7 +182,7 @@ Note:
 
 参考示例: (之后可以把上一次的**投票链接**放此处参考, 记得修改**版本号**)
 
-> 1.5.0 投票连接: https://lists.apache.org/thread/96f7xptw7q82ykozv95xoc56vfc6z7lc
+> 1.5.0 vote 🔗: https://lists.apache.org/thread/96f7xptw7q82ykozv95xoc56vfc6z7lc
 
 > 考虑提前 cc 各位 Mentor 的 Mail 📮 及 (Possibly) Friendly Mail 📮
 
