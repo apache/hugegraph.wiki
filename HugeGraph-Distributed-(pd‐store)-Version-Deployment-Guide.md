@@ -1,3 +1,6 @@
+> Note: 可以参考仓库 Docker-Compose 的[分布式集群](https://github.com/apache/incubator-hugegraph/blob/master/docker/docker-compose-3pd-3store-3server.yml)/配置进行类似的配置
+
+
 # 前置条件
 
 - Linux, MacOS (Windows 环境下尚未进行过测试)
