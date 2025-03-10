@@ -228,21 +228,21 @@ raft:
   peers-list: 127.0.0.1:8610,127.0.0.1:8611,127.0.0.1:8612
 
 store:
-  # store 下线时间。超过该时间，认为 store 永久不可用，分配副本到其他机器，单位秒
+  # The store offline timeout. If the store is unavailable for longer than this time, it is considered permanently unavailable, and replicas will be allocated to other machines. The unit is seconds
   max-down-time: 172800
-  # 是否开启 store 监控数据存储
+  # Enable store monitoring data storage
   monitor_data_enabled: true
-  # 监控数据的间隔，minute (默认), hour, second
+  # Monitoring data interval，minute (default), hour, second
   # default: 1 min * 1 day = 1440
   monitor_data_interval: 1 minute
-  # 监控数据的保留时间 1 天; day, month, year
+  # Monitoring data retention period 1 day; day, month, year
   monitor_data_retention: 1 day
   initial-store-count: 1
 
 partition:
-  # 默认每个分区副本数
+  # Default number of replicas per partition
   default-shard-count: 1
-  # 默认每机器最大副本数，初始分区数 = store-max-shard-count * store-number / default-shard-count
+  # Default maximum number of replicas per machine, initial number of partitions = store-max-shard-count * store-number / default-shard-count
   store-max-shard-count: 12
 ```
 
@@ -268,24 +268,20 @@ management:
         include: "*"
 
 grpc:
-  # grpc 的服务地址
   host: 127.0.0.1
   port: 8500 # ⚠️Local testing requires configuring different ports.
   netty-server:
     max-inbound-message-size: 1000MB
 raft:
-  # raft 缓存队列大小
   disruptorBufferSize: 1024
   address: 127.0.0.1:8510 # ⚠️Local testing requires configuring different ports.
   max-log-file-size: 600000000000
-  # 快照生成时间间隔，单位秒
   snapshotInterval: 1800
 server:
-  # rest 服务地址
   port: 8520 # ⚠️Local testing requires configuring different ports.
 
 app:
-  # 存储路径，支持多个路径，逗号分割
+  # Storage path: Supports multiple paths, separated by commas.
   data-path: ./storage # ⚠️Local testing requires configuring different path.
   #raft-path: ./storage
 
