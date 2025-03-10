@@ -203,28 +203,28 @@ license:
   verify-path: ./conf/verify-license.json
   license-path: ./conf/hugegraph.license
 grpc:
-  # 集群模式
-  port: 8686 # ⚠️本地测试要配不同端口
+  # cluster mode
+  port: 8686 # ⚠️Local testing requires configuring different ports.
   host: 127.0.0.1 
 
 server:
-  # rest 服务端口号
-  port: 8620 # ⚠️本地测试要配不同端口
+  # rest server port
+  port: 8620 # ⚠️Local testing requires configuring different ports.
 
 pd:
-  # 存储路径
-  data-path: ./pd_data # ⚠️本地测试要配不同路径
-  # 自动扩容的检查周期，定时检查每个 store 的分区数量，自动进行分区数量平衡
+  # data path
+  data-path: ./pd_data # ⚠️Local testing requires configuring different path.
+  # Auto-scaling check cycle: Periodically check the number of partitions in each store and automatically balance the partition count.
   patrol-interval: 1800
-  # 初始 store 列表，在列表内的 store 自动激活
+  # Initial store list: Stores in the list are automatically activated.
   initial-store-count: 1
   # grpc IP:grpc port 
-  # store 的配置信息
+  # store config info
   initial-store-list: 127.0.0.1:8500,127.0.0.1:8501,127.0.0.1:8502
 
 raft:
-  # 集群模式
-  address: 127.0.0.1:8610 # ⚠️本地测试要配不同端口
+  # cluster mode
+  address: 127.0.0.1:8610 # ⚠️Local testing requires configuring different ports.
   peers-list: 127.0.0.1:8610,127.0.0.1:8611,127.0.0.1:8612
 
 store:
@@ -254,7 +254,7 @@ Modify `application.yml` for each Store node. Example:
 
 ```YAML
 pdserver:
-  # pd 服务地址，多个 pd 地址用逗号分割 ⚠️配置 pd 的 rpc 端口
+  # PD service address, multiple PD addresses separated by commas ⚠️ Configure the RPC port for PD.
   address: 127.0.0.1:8686,127.0.0.1:8687,127.0.0.1:8688
 
 management:
@@ -270,23 +270,23 @@ management:
 grpc:
   # grpc 的服务地址
   host: 127.0.0.1
-  port: 8500 # ⚠️本地测试要配不同端口
+  port: 8500 # ⚠️Local testing requires configuring different ports.
   netty-server:
     max-inbound-message-size: 1000MB
 raft:
   # raft 缓存队列大小
   disruptorBufferSize: 1024
-  address: 127.0.0.1:8510 # ⚠️本地测试要配不同端口
+  address: 127.0.0.1:8510 # ⚠️Local testing requires configuring different ports.
   max-log-file-size: 600000000000
   # 快照生成时间间隔，单位秒
   snapshotInterval: 1800
 server:
   # rest 服务地址
-  port: 8520 # ⚠️本地测试要配不同端口
+  port: 8520 # ⚠️Local testing requires configuring different ports.
 
 app:
   # 存储路径，支持多个路径，逗号分割
-  data-path: ./storage # ⚠️本地测试要配不同路径
+  data-path: ./storage # ⚠️Local testing requires configuring different path.
   #raft-path: ./storage
 
 spring:
