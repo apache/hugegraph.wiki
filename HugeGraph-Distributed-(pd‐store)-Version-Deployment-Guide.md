@@ -114,9 +114,9 @@ https://hugegraph.apache.org/docs/quickstart/hugegraph-server/#517-create-an-exa
   - rpc ports: 8686, 8687, 8688
   - rest ports: 8620, 8621, 8622
 - 3 Store
-  - raft ports: 8610, 8611, 8612
-  - rpc ports: 8686, 8687, 8688
-  - rest ports: 8620, 8621, 8622
+  - raft ports: 8510, 8511, 8512
+  - rpc ports: 8500, 8501, 8502
+  - rest ports: 8520, 8521, 8522
 - 3 Server (disable auth + use distributed scheduler)
   - rest ports: 8081, 8082, 8083
   - rpc ports: 8091, 8092, 8093
