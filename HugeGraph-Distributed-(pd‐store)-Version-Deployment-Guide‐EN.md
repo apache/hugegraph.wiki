@@ -1,4 +1,4 @@
-> Note: You can refer to the [[distributed cluster](https://github.com/apache/incubator-hugegraph/blob/master/docker/docker-compose-3pd-3store-3server.yml)]configuration in the Docker-Compose repository for similar setup.
+> Note: You can refer to the [[distributed cluster](https://github.com/apache/incubator-hugegraph/blob/master/docker/docker-compose-3pd-3store-3server.yml)] configuration in the Docker-Compose repository for similar setup.
 
 # Prerequisites
 
@@ -302,4 +302,4 @@ logging:
     root: info
 ```
 
-[[Download multi-store.zip](https://github.com/hugegraph/hugegraph/releases/download/pd-store-tmp/multi-store.zip)]for full Store node configuration files.
+[[Download multi-store.zip](https://github.com/hugegraph/hugegraph/releases/download/pd-store-tmp/multi-store.zip)] for full Store node configuration files.
