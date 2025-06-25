@@ -216,7 +216,7 @@ git checkout -b release-1.x.x # tag 可以在 GitHub 上打
 (非首次)平常发版主要是要修改项目的**版本号**, 若是不同模块如果有多个版本号的就比较麻烦, 建议统一为一个这样子目录就可直接继承父的, 避免忘记修改的事情, 建议使用 mvn 插件修改:
 
 ```bash
-# 最新使用了 `rivison` 统一管理版本号, 不再需要下面的方式修改, 之后可以抽出
+# 最新使用了 `revision` 统一管理版本号, 不再需要下面的方式修改, 之后可以抽出
 # 1. (当前在 release-1.0.0 分支) 统一修改版本号 (另建议人工检查 XXVersion 类的版本号)
 mvn versions:set -DnewVersion=1.0.0 # 请特别注意, 如果子模块使用变量直接继承父版本的, 请勿手动改回
 
@@ -228,6 +228,12 @@ find ./ -name rat.txt -print0 | xargs -0 -I file cat file > merged-rat # 然后�
 
 mvn apache-rat:help -Ddetail=true # 可以查看详细参数, 设置一些排除文件等
 ```
+
+使用了 `revision` 统一管理版本号: 在这个 [PR](https://github.com/apache/incubator-hugegraph/pull/2797) 后，若想 upgrade 项目版本，需要修改三个地方
+
+- `hugegraph-commons/hugegraph-common/src/main/resources/version.properties`
+- `hugegraph-commons/pom.xml` 中的 revision
+- `pom.xml` 中的 revision
 
 ##### 如何处理二进制文件 (重要)
 
