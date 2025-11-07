@@ -32,7 +32,7 @@
 
 后面我会以 `apache-hugegraph` 的多个项目模块(server/toolchain/commons)为例, 给大家记录下所需的流程. 下面不少配置都是**初次**配好后就可重复使用的, 所以前面看起来比较多实际并不会太麻烦, 不用担心 :)
 
-PS: 第一次发版由于涉及包名修改和不少配置初始化, 模块顺序是 **"server/core → toolchain → computer → AI"** (目前处于 server 即将完结的阶段), 准备进入投票
+PS: 一般来说发版模块顺序是 **"server/core → toolchain → computer → AI"** , validate 后进入投票
 
 ## 0x01. 初始 GPG
 
