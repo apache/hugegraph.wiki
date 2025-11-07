@@ -32,13 +32,13 @@
 
 后面我会以 `apache-hugegraph` 的多个项目模块(server/toolchain/commons)为例, 给大家记录下所需的流程. 下面不少配置都是**初次**配好后就可重复使用的, 所以前面看起来比较多实际并不会太麻烦, 不用担心 :)
 
-PS: 第一次发版由于涉及包名修改和不少配置初始化, 模块顺序是 **"commons –> toolchain –> server"** (目前处于 server 即将完结的阶段), 准备进入投票
+PS: 第一次发版由于涉及包名修改和不少配置初始化, 模块顺序是 **"server/core → toolchain → computer → AI"** (目前处于 server 即将完结的阶段), 准备进入投票
 
 ## 0x01. 初始 GPG
 
-之前没有用过, 或者不熟悉 GPG 的同学可以参考[此文](https://www.ruanyifeng.com/blog/2013/07/gpg.html)简单了解/配置, 简单说它就是为了验证**发版人/发布者**身份的验证器 (后文假定已经初步了解)
+之前没有用过, 或者不熟悉 `GPG` 的同学可以参考[此文](https://www.ruanyifeng.com/blog/2013/07/gpg.html)简单了解/配置, 简单说它就是为了验证**发版人/发布者**身份的验证器 (后文假定已经初步了解)
 
-最简单的例子以 github 提交为例, 默认 git 的一次提交只需要 "**用户名 + 邮箱**" 标识就可以, 但是它是可以任意填写/伪造的, 并且一个开发者也可能有不同的环境/邮箱, 如何确保提交到远端 (github/gitbox) 的代码的安全性呢, 通过 GPG 在本地生成一个密钥, 设置后对你的所有提交自动加上**签名**
+最简单的例子以 GitHub 提交为例, 默认 git 的一次提交只需要 "**用户名 + 邮箱**" 标识就可以, 但是它是可以任意填写/伪造的, 并且一个开发者也可能有不同的环境/邮箱, 如何确保提交到远端 (github/gitbox) 的代码的安全性呢, 通过 GPG 在本地生成一个密钥, 设置后对你的所有提交自动加上**签名**
 
 #### 1. 本地生成 pgp 公私钥
 
@@ -104,17 +104,6 @@ svn ci -m "add gpg public key for xxx" # xxx 对应你的 ApacheId
 # curl https://dist.apache.org/repos/dist/release/incubator/hugegraph/KEYS 
 ```
 
-<details>
-<summary> Legacy Issue </summary>
-#### 3. 提交 JIRA 工单配置 Maven/SVN 权限
-
-*这个已经完成, 无需再管, 其他同学可以跳过*
-
-这个按照官方文档指示, 我们也需要提交一个工单申请 maven(nexus) 的权限, 这样之后项目需要被用户公开访问的 jar 包才能正常获取, 另外就是 SVN 仓库默认似乎也是不存在的, 也需要申请一下地址(建议一起申请下)
-
-Project 选择 `Incubator`, 然后描述里主要就填写前三个参数,  SVN 地址可以直接换成 Github 地址, 第四个 `TLP project` 没太理解, 看了下似乎暂不用管 (搜索了关键词看了下其他项目提交的工单, 基本如此) [我们的 maven 工单见[INFRA-23771](https://issues.apache.org/jira/browse/INFRA-23771), SVN 工单见 [INFRA-23796](https://issues.apache.org/jira/browse/INFRA-23796)]
-</details>
-
 ## 0x02. 配置 Maven 
 
 这是一个主要的流程, 其中关键点在于第一次如何配置发版的一些用户/项目信息, 然后其中大部分是**主发版/打包**同学才需要配置的, 其他同学可跳过此章节, 或者跳过第 1 + 2 点, 并不需要全部照搬
@@ -141,7 +130,7 @@ Password: # 这里填写你要加密的明文
 **注:** 简单尝试可以看到 mvn 的加密相同字符串并不会输出同样的密文, 推测安全性也还可以.
 
 然后编辑本地的 maven 配置文件 (e.g: `~/.m2/settings.xml`), 如果上面的 gpg 中私钥加了密码, 配置中就需要单独再加一个它的配置 (参考文档)。
-如果 apache 账户密码做了加密处理，则 password 填加密后的密码，如果没有则直接填 apache 账户密码（若在 CI 中，则直接填 apache 账户密码）。
+如果 apache 账户密码做了加密处理，则 password 填加密后的密码，如果没有则直接填 apache 账户密码（若在 Action CI 中，请务必直接填 ASF **明文**鉴权信息）。
 
 ```xml
 <!-- 建议使用默认的模板修改, 找到 servers 选项, 填写下面两个 -->
@@ -175,8 +164,9 @@ Password: # 这里填写你要加密的明文
   </profiles>
 ```
 
-#### 2.1 配置项目的 pom.xml (仅首次发版需要)
+#### 2.1 配置项目的 pom.xml (仅首次发版需要, 暂略)
 
+<details>
 首先设置/修改 `parent` 字段, hugegraph 原有配置的是 `org.sonatype.oss`, 参考官方文档改为 (注意版本应选用官方最新值 - 2022.10)
 
 ```xml
@@ -188,6 +178,7 @@ Password: # 这里填写你要加密的明文
 ```
 
 然后官方告诉你继承它的作用是帮你默认配置了发布地址, 所以如果原 pom 里有 `distributionManagement` 配置项, 则需要移除, 这里 `hugegraph-commons` 没有, 但是有一个`scm`的配置, 不清楚是否需要移除 (暂时没动)
+</details>
 
 ---
 
@@ -217,8 +208,6 @@ git checkout -b release-1.x.x # tag 可以在 GitHub 上打
 
 ```bash
 # 最新使用了 `revision` 统一管理版本号, 不再需要下面的方式修改, 之后可以抽出
-# 1. (当前在 release-1.0.0 分支) 统一修改版本号 (另建议人工检查 XXVersion 类的版本号)
-mvn versions:set -DnewVersion=1.0.0 # 请特别注意, 如果子模块使用变量直接继承父版本的, 请勿手动改回
 
 # 2. (推荐) RAT License 检查
 mvn apache-rat:check # 它会在每个模块下生成一个检查文本报告, 有问题需要立刻处理
