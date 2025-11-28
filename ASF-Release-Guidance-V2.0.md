@@ -585,7 +585,6 @@ On behalf of Apache HugeGraph(incubating) Team
 ```
 
 
-
 下载原有 `clutch status` 信息, 并进行更新, 生效后可在 [clutch](https://incubator.apache.org/clutch/hugegraph.html) 和 [projects](https://incubator.apache.org/projects/hugegraph.html) 页面查询 (**注:** 新的 PMC/Committer 等也需要及时更新到页面上)
 
 ```bash
@@ -609,7 +608,9 @@ vim hugegraph.xml
 svn commit -m "update release info for hugegraph ${release_version}"
 ```
 
-至此, 所有流程走完, 一次完整的发版流程就告一段落, 后续如果发现发版内容有严重问题, 可参考打补丁流程. (另外, 官方**公众号** 的文章更新请务必提前准备)
+至此, 所有流程走完, 一次完整的发版流程就告一段落, 后续如果发现发版内容有严重问题, 可参考打补丁流程. 
+
+> 另外, 官方**公众号** 的文章更新请务必提前准备, 及时同步推送感知
 
 ---
 
