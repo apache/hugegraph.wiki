@@ -1,6 +1,8 @@
 **Welcome to the HugeGraph wiki!**
 
-For more documentation, please refer to https://hugegraph.apache.org/docs and https://github.com/hugegraph/hugegraph/wiki.
+For more documentation, please refer:
+- https://hugegraph.apache.org/docs (users/dev)
+- https://whimsy.apache.org/committers/tools (committers)
 
 # Release In Apache Way 
 
