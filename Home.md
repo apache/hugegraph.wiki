@@ -2,7 +2,7 @@
 
 For more documentation, please refer:
 - https://hugegraph.apache.org/docs (users/dev)
-- https://whimsy.apache.org/committers/tools (committers)
+- https://whimsy.apache.org/roster/committee/hugegraph (committers)
 
 # Release In Apache Way 
 
